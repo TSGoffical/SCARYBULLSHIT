@@ -1,9 +1,9 @@
-/* Phones have no Comic Sans or Impact, so lookalikes come with the site */
+/* Phones have no Comic Sans or Impact, so lookalikes come with the site. Chalkboard SE is the closest font iPhones have built in. */
 @font-face{font-family:"Comic Relief";src:url(fonts/comic.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Comic Relief";src:url(fonts/comic-bold.woff2) format("woff2");font-weight:700;font-display:swap}
 @font-face{font-family:Anton;src:url(fonts/title.woff2) format("woff2");font-weight:400 700;font-display:swap}
 *{box-sizing:border-box}
-body{margin:0;padding:8px;background:#163000 url(img/grass.gif);color:#000;font:16px "Comic Sans MS","Comic Relief",sans-serif;overflow-x:hidden}
+body{margin:0;padding:8px;background:#163000 url(img/grass.gif);color:#000;font:16px "Comic Relief","Comic Sans MS","Chalkboard SE",sans-serif;overflow-x:hidden}
 img{max-width:100%;height:auto;image-rendering:pixelated;border:0}
 h1,h2,p{margin:0 0 10px}
 a{color:#00f}a:visited{color:#808}
@@ -14,7 +14,7 @@ button,.big{cursor:pointer;font-family:inherit}
 .strip span{display:inline-block;padding-left:100%;animation:slide 24s linear infinite}
 @keyframes slide{to{transform:translateX(-100%)}}
 header{text-align:center;padding:14px 8px 6px;background:#ff0;border-bottom:6px double #f00}
-h1{font:bold clamp(30px,8.4vw,74px)/1 Impact,Anton,sans-serif;color:#f00;text-shadow:.03em .03em 0 #000,.06em .06em 0 #0c0;letter-spacing:1px}
+h1{font:bold clamp(30px,8.4vw,74px)/1 Anton,Impact,sans-serif;color:#f00;text-shadow:.03em .03em 0 #000,.06em .06em 0 #0c0;letter-spacing:1px}
 .blink{animation:blink 1.4s steps(1) infinite}
 @keyframes blink{60%{opacity:0}}
 .cols{display:grid;grid-template-columns:170px minmax(0,1fr) 170px}
