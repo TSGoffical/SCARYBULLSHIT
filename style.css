@@ -1,0 +1,49 @@
+*{box-sizing:border-box}
+body{margin:0;padding:8px;background:#163000 url(img/grass.gif);color:#000;font:16px "Comic Sans MS","Comic Sans","Comic Neue",cursive;overflow-x:hidden}
+img{max-width:100%;height:auto;image-rendering:pixelated;border:0}
+h1,h2,p{margin:0 0 10px}
+a{color:#00f}a:visited{color:#808}
+button,.big{cursor:pointer;font-family:inherit}
+:focus-visible{outline:3px dashed #f0f;outline-offset:3px}
+#page{max-width:940px;margin:0 auto;background:#fff;border:6px ridge #c0c0c0}
+.strip{background:#000080;color:#ff0;font-weight:bold;overflow:hidden;white-space:nowrap;padding:5px 0}
+.strip span{display:inline-block;padding-left:100%;animation:slide 24s linear infinite}
+@keyframes slide{to{transform:translateX(-100%)}}
+header{text-align:center;padding:14px 8px 6px;background:#ff0;border-bottom:6px double #f00}
+h1{font:bold clamp(30px,8.4vw,74px)/1 Impact,"Arial Black",sans-serif;color:#f00;text-shadow:.03em .03em 0 #000,.06em .06em 0 #0c0;letter-spacing:1px}
+.blink{animation:blink 1.4s steps(1) infinite}
+@keyframes blink{60%{opacity:0}}
+.cols{display:grid;grid-template-columns:170px minmax(0,1fr) 170px}
+.side{background:#c0c0ff;padding:8px;text-align:center;font-size:14px}
+main{padding:14px;text-align:center;border:solid #808080;border-width:0 3px}
+.box{background:#fff;border:3px outset #ccc;margin-bottom:12px;padding:8px}
+.box h2{font-size:15px;background:#000080;color:#fff;margin:-8px -8px 8px;padding:4px}
+.box ul{margin:0;padding:0;list-style:none;line-height:1.7}
+/* the big green button */
+.big{display:block;width:100%;margin:6px 0;padding:20px 10px;text-decoration:none;color:#fff!important;font:bold clamp(34px,8vw,62px)/1 Arial,sans-serif;text-shadow:0 2px 3px #030;background:linear-gradient(#8bf05a,#2fb410 48%,#1c9400 52%,#48d022);border:4px outset #7be04a;border-radius:16px;box-shadow:0 6px 0 #0c5200,0 10px 16px #0008;animation:throb 1.6s ease-in-out infinite}
+.big small{display:block;font-size:16px;margin-top:8px}
+.big:active{transform:translateY(5px);box-shadow:0 1px 0 #0c5200}
+@keyframes throb{50%{filter:brightness(1.18)}}
+.hero{display:flex;align-items:flex-end;justify-content:center;gap:6px}
+.hero img{flex:0 1 auto;min-width:0}
+.decoy{display:block;width:100%;margin:8px 0;padding:10px 4px;color:#fff;font:bold 18px Arial,sans-serif;background:linear-gradient(#6fdc40,#1c8a00);border:3px outset #7be04a;border-radius:8px}
+.ad{border:4px dashed #f00;background:#ff0;padding:10px;margin:16px 0}
+.ad button{font-weight:bold;font-size:17px;padding:8px 14px}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}
+.shots img{display:block;width:100%;border:5px ridge #f0f}
+table{width:100%;border-collapse:separate;border-spacing:3px;background:#808080;text-align:left;margin:12px 0}
+td,th{background:#fff;padding:6px}th{background:#0ff}
+ol{text-align:left;padding-left:26px;line-height:1.6}
+.count{display:inline-block;background:#000;color:#0f0;font:bold 19px "Courier New",monospace;letter-spacing:2px;padding:4px 6px;border:3px inset #888}
+hr{height:8px;border:0;background:linear-gradient(90deg,red,orange,yellow,lime,cyan,blue,magenta)}
+footer{background:#c0c0c0;border-top:3px outset #fff;text-align:center;padding:12px;font-size:14px}
+/* pretend Windows boxes */
+.win{position:fixed;z-index:9;width:min(330px,calc(100vw - 24px));background:#c0c0c0;border:3px outset #fff;font:14px Tahoma,"MS Sans Serif",Arial,sans-serif;box-shadow:4px 4px 0 #0006}
+.bar{display:flex;justify-content:space-between;align-items:center;background:linear-gradient(90deg,#000080,#1084d0);color:#fff;font-weight:bold;padding:3px 3px 3px 7px}
+.bar button{min-width:30px;min-height:28px;font:bold 14px Arial;background:#c0c0c0;border:2px outset #fff}
+.in{padding:12px;text-align:center}.in img{height:90px;width:auto}.in p{margin:8px 0}
+.in button{padding:7px 18px;font:14px Tahoma,Arial,sans-serif;background:#c0c0c0;border:3px outset #fff}
+.in>button{margin-top:10px}
+progress{width:100%;height:24px;accent-color:#000080}
+@media(max-width:760px){.cols{grid-template-columns:minmax(0,1fr)}main{order:-1;border-width:0 0 3px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.strip{white-space:normal;text-align:center}.strip span{padding:0 8px}}
