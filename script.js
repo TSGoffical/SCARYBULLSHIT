@@ -1,7 +1,7 @@
 'use strict';
 // Paste the link to the finished .apk between the quotes when there is one.
 // It must be a file on this project's own GitHub releases page, any other link is ignored.
-const DOWNLOAD = '';
+const DOWNLOAD = 'https://github.com/TSGoffical/SCARYBULLSHIT/releases/download/v0.1/scarybullshit.apk';
 const ALLOWED = 'https://github.com/TSGoffical/SCARYBULLSHIT/releases/';
 
 const $ = id => document.getElementById(id);
@@ -32,7 +32,7 @@ function safeLink(link) {
 }
 if (safeLink(DOWNLOAD)) {
   $('dl').href = DOWNLOAD;
-  $('state').textContent = 'Downloads an .apk file for Meta Quest.';
+  $('state').textContent = 'Version 0.1. Downloads a 47 MB .apk file for Meta Quest.';
 } else {
   $('state').textContent = 'Not finished yet! The button is just for show until it is.';
   $('dl').onclick = e => {
